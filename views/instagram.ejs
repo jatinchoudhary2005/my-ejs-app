@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h1>Instagram Feed</h1>
+<% posts.forEach(post => { %>
+  <div style="border:1px solid black; margin:10px; padding:10px;">
+    <h3>@<%= post.user %></h3>
+    <p><%= post.caption %></p>
+    <p>❤ <%= post.likes %> likes</p>
+  </div>
+<% }) %>
+
+</body>
+</html>
